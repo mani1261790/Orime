@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orime — iPad用のコードエディタ</title>
-<meta name="description" content="課題のPDFを横に並べて、iPadでコードを書いて実行。C++やPython、Jupyter Notebookにも対応するエディタです。">
+<meta name="description" content="OrimeはiPad用のコードエディタです。C++やPythonを端末内で実行し、PDFやCSV、Jupyter Notebookを並べて作業できます。">
 <link rel="canonical" href="https://mani1261790.github.io/Orime/">
 <link rel="alternate" hreflang="ja" href="https://mani1261790.github.io/Orime/">
 <link rel="alternate" hreflang="en" href="https://mani1261790.github.io/Orime/en/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mani1261790.github.io/Orime/">
 <meta property="og:title" content="Orime — iPad用のコードエディタ">
-<meta property="og:description" content="課題のPDFを横に並べて、iPadでコードを書いて実行。C++やPython、Jupyter Notebookにも対応するエディタです。">
+<meta property="og:description" content="OrimeはiPad用のコードエディタです。C++やPythonを端末内で実行し、PDFやCSV、Jupyter Notebookを並べて作業できます。">
 <meta property="og:image" content="https://mani1261790.github.io/Orime/assets/orime.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:creator" content="@mani124124">
@@ -28,16 +28,16 @@
 <section class="hero">
 <img class="appicon" src="./assets/orime.png" width="320" height="320" alt="">
 <h1>Orime</h1>
-<p class="intro">iPadで使えるコードエディタ。<br>課題のPDFを横に並べて、<wbr>コードを書いて実行。</p>
+<p class="intro">iPadのためのコードエディタ。<br>C++やPythonを、<wbr>その場で書いて実行。</p>
 <a class="primary" href="#tour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>操作画面を見る</a>
 <p class="spec">iPadOS 26以降　·　App Store公開準備中</p>
 <a class="source" href="./support/">使い方とサポート ↗</a>
 </section>
 <section id="tour" aria-label="操作画面">
-<figure><a class="ipad" href="./assets/editor.webp" aria-label="画面を拡大"><img width="2732" height="2048" fetchpriority="high" src="./assets/editor.webp" alt="課題を読みながら、コードを書く。"></a>
+<figure><a class="ipad" href="./assets/editor.webp" aria-label="画面を拡大"><img width="2732" height="2048" fetchpriority="high" src="./assets/editor.webp" alt="仕様書とコードを、ひとつの画面に。"></a>
 <figcaption hidden><div class="switcher" role="group" aria-label="画面を切り替える"><button type="button" data-scene="editor" aria-pressed="true">コードとPDF</button><button type="button" data-scene="notebook" aria-pressed="false">Notebook</button><button type="button" data-scene="table" aria-pressed="false">CSV</button><button type="button" data-scene="image" aria-pressed="false">PGM</button><button type="button" data-scene="assistant" aria-pressed="false"><span>アシスタント</span><span class="narrow">AI</span></button></div></figcaption>
 </figure>
-<div class="scenes" aria-live="polite"><article id="editor"><h2>課題を読みながら、コードを書く。</h2><p>左にC++のコード、右に講義資料のPDF。入力例を見ながらプログラムを書き、実行結果は左下のターミナルで確認できます。</p></article><article id="notebook" hidden><h2>セルごとに、計算を確かめる。</h2><p>Jupyter Notebook（.ipynb）を開いて、Pythonのセルを一つずつ実行。Markdownの数式と計算結果を同じノートで見比べられます。</p></article><article id="table" hidden><h2>表とテキストを切り替える。</h2><p>測定値を列ごとに並べ替えたり、行や列を追加したり。区切り文字を確かめたいときは、同じタブでテキストに切り替えられます。</p></article><article id="image" hidden><h2>画像処理の結果を、その場で見る。</h2><p>プログラムが書き出したPGM画像をファイル一覧から開けます。コードの隣に置けば、明るさや輪郭の変化も追えます。</p></article><article id="assistant" hidden><h2>気になる行を選んで質問。</h2><p>「この配列で行列を表せる？」と、選んだコードについて質問できます。画面は回答の表示例です。</p></article></div>
+<div class="scenes" aria-live="polite"><article id="editor"><h2>仕様書とコードを、ひとつの画面に。</h2><p>センサーの仕様書を右に開いたまま、左で測定値を集計するC++のコードを編集。実行結果は下のターミナルで確認できます。</p></article><article id="notebook" hidden><h2>セルごとに、計算を確かめる。</h2><p>Jupyter Notebook（.ipynb）を開いて、Pythonのセルを一つずつ実行。Markdownの数式と計算結果を同じノートで見比べられます。</p></article><article id="table" hidden><h2>表とテキストを切り替える。</h2><p>測定値を列ごとに並べ替えたり、行や列を追加したり。区切り文字を確かめたいときは、同じタブでテキストに切り替えられます。</p></article><article id="image" hidden><h2>画像処理の結果を、その場で見る。</h2><p>プログラムが書き出したPGM画像をファイル一覧から開けます。コードの隣に置けば、明るさや輪郭の変化も追えます。</p></article><article id="assistant" hidden><h2>気になる行を選んで質問。</h2><p>選んだコードについて、計算の流れや型の違いを質問できます。画面は平均温度の計算に関する回答の表示例です。</p></article></div>
 </section>
 <section class="features"><h2>主な機能</h2><div class="grid"><article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg><h3>フォルダを開いて編集</h3><p>「ファイル」から選んだフォルダに自動保存。ファイル名の検索、コードの検索と置換、タブの並べ替えができます。</p></article>
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14q3 0 3 3v12q0 3-3 3H5q-3 0-3-3V6q0-3 3-3Zm1 5 4 4-4 4m7 0h5"/></svg><h3>iPadの中で実行</h3><p>C、C++、Pythonなどを端末内で実行。ターミナルではコマンドでファイルを操作したり、標準入力を渡したりできます。</p></article>
