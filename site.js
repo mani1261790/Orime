@@ -1,35 +1,68 @@
-const themeKey = 'orime-appearance';
-const root = document.documentElement;
-try {
-  const theme = localStorage.getItem(themeKey);
-  if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
-} catch { /* Storage may be unavailable in private browsing. */ }
-
-document.addEventListener('DOMContentLoaded', () => {
-  const select = document.querySelector('nav select');
-  select.parentElement.hidden = false;
-  select.value = root.dataset.theme || 'auto';
-  select.addEventListener('change', () => {
-    const theme = select.value;
-    root.dataset.theme = theme;
-    try {
-      if (theme === 'auto') localStorage.removeItem(themeKey);
-      else localStorage.setItem(themeKey, theme);
-    } catch { /* Keep the selected theme for this page. */ }
+(() => {
+  const root = document.documentElement;
+  function save(key, value) {
+    try { localStorage.setItem('orime-' + key, value); } catch {}
+  }
+  function read(key) {
+    try { return localStorage.getItem('orime-' + key); } catch { return null; }
+  }
+  const theme = read('appearance');
+  if (['dark', 'light'].includes(theme)) root.dataset.theme = theme;
+  document.addEventListener('DOMContentLoaded', () => {
+    const appearance = document.querySelector('#appearance');
+    const label = document.querySelector('.appearance-value');
+    const switcher = document.querySelector('.language');
+    const brand = document.querySelector('.brand');
+    const alt = document.querySelector('#translation');
+    const description = document.querySelector('meta[name=description]');
+    const data = {
+      [root.lang]: {title: document.title, desc: description.content, home: brand.getAttribute('href')},
+      [switcher.lang]: alt.dataset
+    };
+    const controls = document.querySelector('.appearance');
+    controls.hidden = false;
+    appearance.value = root.dataset.theme || 'auto';
+    appearance.addEventListener('change', () => {
+      root.dataset.theme = appearance.value;
+      save('appearance', appearance.value);
+      label.textContent = appearance.selectedOptions[0].text;
+    });
+    function display(lang) {
+      const ja = lang === 'ja';
+      if (lang !== root.lang) {
+        const details = [...document.querySelectorAll('main details')].map(d => d.open);
+        for (const tag of ['main', 'footer']) {
+          const current = document.querySelector(tag);
+          const replacement = alt.content.querySelector(tag);
+          current.replaceWith(replacement);
+          alt.content.append(current);
+        }
+        document.querySelectorAll('main details').forEach((d,i) => d.open = details[i]);
+        root.lang = lang;
+        document.title = data[lang].title;
+        description.content = data[lang].desc;
+        document.querySelector('[property="og:title"]').content = document.title;
+        document.querySelector('[property="og:description"]').content = description.content;
+        brand.href = data[lang].home;
+        document.querySelector('nav').setAttribute('aria-label',ja?'メイン':'Main');
+        appearance.setAttribute('aria-label',ja?'ページの外観':'Page appearance');
+        const labels = ja ? ['自動','ライト','ダーク'] : ['Auto','Light','Dark'];
+        labels.forEach((v,i) => appearance.options[i].text = v);
+        switcher.lang = ja ? 'en' : 'ja';
+        switcher.textContent = ja ? 'English' : '日本語';
+        switcher.href = document.querySelector('link[hreflang="'+switcher.lang+'"]').href;
+      }
+      label.textContent = appearance.selectedOptions[0].text;
+      document.dispatchEvent(new Event('orime-language'));
+    }
+    const requested = new URL(location.href).searchParams.get('lang');
+    const initial = requested || (root.lang === 'en' ? 'en' : read('language'));
+    display(['ja','en'].includes(initial) ? initial : root.lang);
+    switcher.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      save('language',switcher.lang);
+      display(switcher.lang);
+    });
   });
-
-  const device = document.querySelector('.ipad');
-  if (!device) return;
-  const image = device.querySelector('img');
-  const buttons = document.querySelectorAll('[data-scene]');
-  document.querySelector('figcaption').hidden = false;
-  buttons.forEach(button => button.addEventListener('click', () => {
-    const name = button.dataset.scene;
-    const current = document.getElementById(name);
-    buttons.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
-    document.querySelectorAll('.scenes article').forEach(article => article.hidden = article !== current);
-    const next = new URL(name + '.webp', image.src);
-    device.href = image.src = next.href;
-    image.alt = current.querySelector('h2').textContent;
-  }));
-});
+})();

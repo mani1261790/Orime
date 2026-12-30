@@ -12,32 +12,34 @@
 <meta property="og:url" content="https://mani1261790.github.io/Orime/">
 <meta property="og:title" content="Orime — iPad用のコードエディタ">
 <meta property="og:description" content="OrimeはiPad用のコードエディタです。C++やPythonを端末内で実行し、PDFやCSV、Jupyter Notebookを並べて作業できます。">
-<meta property="og:image" content="https://mani1261790.github.io/Orime/assets/orime.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://mani1261790.github.io/Orime/assets/orime-wordmark-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Orimeのアイコンとロゴ">
+<meta name="twitter:image" content="https://mani1261790.github.io/Orime/assets/orime-wordmark-card.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@mani124124">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="./assets/orime.png">
-<script src="./site.js"></script>
-<link rel="stylesheet" href="./style.css">
+<script src="./site.js?v=beta1"></script>
+<link rel="stylesheet" href="./style.css?v=beta1">
+<link rel="stylesheet" href="./demo.css?v=beta1"><script defer src="./demo.js?v=beta1"></script>
 </head>
 <body>
 <header><nav aria-label="メイン"><a class="brand" href="./"><img src="./assets/orime.png" alt="" width="32" height="32">Orime</a>
-<div><label hidden>◐ <select aria-label="外観"><option value="auto">自動</option><option value="light">ライト</option><option value="dark">ダーク</option></select></label>
-<a href="./en/" lang="en">English</a></div></nav></header>
+<div class="nav-end"><label class="appearance" hidden><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.4" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M10 2.6a7.4 7.4 0 0 1 0 14.8z" fill="currentColor"/></svg><span class="appearance-value" aria-hidden="true"></span><select id="appearance" aria-label="ページの外観"><option value="auto">自動</option><option value="light">ライト</option><option value="dark">ダーク</option></select></label>
+<a class="language" href="./en/" lang="en">English</a></div></nav></header>
 <main><div class="sky"></div>
 <section class="hero">
 <img class="appicon" src="./assets/orime.png" width="320" height="320" alt="">
 <h1>Orime</h1>
 <p class="intro">iPadのためのコードエディタ。<br>C++やPythonを、<wbr>その場で書いて実行。</p>
-<a class="primary" href="#tour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>操作画面を見る</a>
-<p class="spec">iPadOS 26以降　·　App Store公開準備中</p>
-<a class="source" href="./support/">使い方とサポート ↗</a>
+<a class="beta-news" href="https://x.com/mani124124">Xで募集情報を確認 ↗</a>
+<p class="spec">無料　·　iPadOS 26以降　·　ベータ版準備中</p>
 </section>
-<section id="tour" aria-label="操作画面">
-<figure><a class="ipad" href="./assets/editor.webp" aria-label="画面を拡大"><img width="2732" height="2048" fetchpriority="high" src="./assets/editor.webp" alt="仕様書とコードを、ひとつの画面に。"></a>
-<figcaption hidden><div class="switcher" role="group" aria-label="画面を切り替える"><button type="button" data-scene="editor" aria-pressed="true">コードとPDF</button><button type="button" data-scene="notebook" aria-pressed="false">Notebook</button><button type="button" data-scene="table" aria-pressed="false">CSV</button><button type="button" data-scene="image" aria-pressed="false">PGM</button><button type="button" data-scene="assistant" aria-pressed="false"><span>アシスタント</span><span class="narrow">AI</span></button></div></figcaption>
-</figure>
-<div class="scenes" aria-live="polite"><article id="editor"><h2>仕様書とコードを、ひとつの画面に。</h2><p>センサーの仕様書を右に開いたまま、左で測定値を集計するC++のコードを編集。実行結果は下のターミナルで確認できます。</p></article><article id="notebook" hidden><h2>セルごとに、計算を確かめる。</h2><p>Jupyter Notebook（.ipynb）を開いて、Pythonのセルを一つずつ実行。Markdownの数式と計算結果を同じノートで見比べられます。</p></article><article id="table" hidden><h2>表とテキストを切り替える。</h2><p>測定値を列ごとに並べ替えたり、行や列を追加したり。区切り文字を確かめたいときは、同じタブでテキストに切り替えられます。</p></article><article id="image" hidden><h2>画像処理の結果を、その場で見る。</h2><p>プログラムが書き出したPGM画像をファイル一覧から開けます。コードの隣に置けば、明るさや輪郭の変化も追えます。</p></article><article id="assistant" hidden><h2>気になる行を選んで質問。</h2><p>選んだコードについて、計算の流れや型の違いを質問できます。画面は平均温度の計算に関する回答の表示例です。</p></article></div>
+<section id="tour" aria-label="操作デモ">
+<div class="ipad"><div class="workspace"><img src="./assets/editor.webp" width="2732" height="2048" alt="コードとPDFを並べた画面"></div></div>
+<div class="demo-note" hidden><span>操作デモ</span><span class="hint"></span><button type="button" class="reset">リセット</button></div>
 </section>
 <section class="features"><h2>主な機能</h2><div class="grid"><article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg><h3>フォルダを開いて編集</h3><p>「ファイル」から選んだフォルダに自動保存。ファイル名の検索、コードの検索と置換、タブの並べ替えができます。</p></article>
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14q3 0 3 3v12q0 3-3 3H5q-3 0-3-3V6q0-3 3-3Zm1 5 4 4-4 4m7 0h5"/></svg><h3>iPadの中で実行</h3><p>C、C++、Pythonなどを端末内で実行。ターミナルではコマンドでファイルを操作したり、標準入力を渡したりできます。</p></article>
@@ -46,10 +48,34 @@
 </div></section>
 <section class="keyboard"><h2>キーボードショートカット</h2><dl><div><dt>フォルダを開く</dt><dd><kbd>⌘</kbd><kbd>O</kbd></dd></div><div><dt>ファイルを探す</dt><dd><kbd>⌘</kbd><kbd>P</kbd></dd></div><div><dt>検索</dt><dd><kbd>⌘</kbd><kbd>F</kbd></dd></div><div><dt>置換</dt><dd><kbd>⌥</kbd><kbd>⌘</kbd><kbd>F</kbd></dd></div><div><dt>実行・全セル実行</dt><dd><kbd>⌘</kbd><kbd>R</kbd></dd></div><div><dt>セルを実行</dt><dd><kbd>⌘</kbd><kbd>Enter</kbd></dd></div></dl></section>
 <section class="links"><div>
-<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><h2>使い方とサポート</h2><p>最初のフォルダの開き方から、対応言語と実行環境まで。</p><a href="./support/">使い方を見る ↗</a></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><h2>サポート</h2><p>最初のフォルダの開き方から、対応言語と実行環境まで。</p><a href="./support/">よくある質問 ↗</a></article>
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5q0-2 2-2h14q2 0 2 2v11q0 2-2 2h-8l-5 4v-4H5q-2 0-2-2ZM12 7v4m0 3v.1"/></svg><h2>不具合・機能の要望</h2><p>不具合の報告や、追加してほしい機能のリクエストはGitHub Issuesへ。</p><a href="https://github.com/mani1261790/Orime/issues">GitHub Issuesで報告する ↗</a></article>
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 1 0 0 10Zm-9 9q0-6 9-6t9 6Z"/></svg><h2>開発者をフォロー</h2><p>Orimeを作っている<a href="https://mani1261790.github.io/">Mani</a>のアカウントです。</p><div><a href="https://x.com/mani124124">X (Twitter) ↗</a>　<a href="https://github.com/mani1261790">GitHub ↗</a></div></article>
 </div></section></main>
 <footer><small>Copyright © 2026 Mani. All rights reserved.</small><div><a href="./support/">サポート</a><a href="./privacy/">プライバシーポリシー</a></div></footer>
+<template id="translation" data-title="Orime — A code editor for iPad" data-desc="Orime is a code editor for iPad. Run C++ and Python on your device and work with PDFs, CSV files and Jupyter notebooks side by side." data-home="./en/"><main><div class="sky"></div>
+<section class="hero">
+<img class="appicon" src="./assets/orime.png" width="320" height="320" alt="">
+<h1>Orime</h1>
+<p class="intro">A code editor for iPad.<br>Write and run C++ and Python right on your device.</p>
+<a class="beta-news" href="https://x.com/mani124124">Follow beta updates on X ↗</a>
+<p class="spec">Free　·　iPadOS 26 or later　·　Beta coming soon</p>
+</section>
+<section id="tour" aria-label="Interactive demo">
+<div class="ipad"><div class="workspace"><img src="./assets/editor.webp" width="2732" height="2048" alt="Code and PDF side by side"></div></div>
+<div class="demo-note" hidden><span>Interactive demo</span><span class="hint"></span><button type="button" class="reset">Reset</button></div>
+</section>
+<section class="features"><h2>Features</h2><div class="grid"><article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg><h3>Work directly in your folder</h3><p>Open a folder in Files and save edits automatically. Search filenames, find and replace text, and rearrange tabs.</p></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14q3 0 3 3v12q0 3-3 3H5q-3 0-3-3V6q0-3 3-3Zm1 5 4 4-4 4m7 0h5"/></svg><h3>Run code on iPad</h3><p>Run C, C++, Python and more on your device. Use the terminal to manage files or enter input for a program.</p></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12q2 0 2 2v14q0 2-2 2H6V3ZM3 7h5m-5 5h5m-5 5h5m4-10h5m-5 4h4"/></svg><h3>Keep your references in view</h3><p>Open PDFs, images, CSV files and notebooks as tabs alongside your code. Preview Markdown with LaTeX equations.</p></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18H4q-2 0-2-3V6q0-3 3-3h14q3 0 3 3v9q0 3-3 3h-8l-6 4ZM7 9h10M7 13h6"/></svg><h3>On-device assistance</h3><p>Apple Intelligence is the default on supported devices. You can also download Gemma. Both process your questions and code on your iPad.</p></article>
+</div></section>
+<section class="keyboard"><h2>Keyboard shortcuts</h2><dl><div><dt>Open folder</dt><dd><kbd>⌘</kbd><kbd>O</kbd></dd></div><div><dt>Find file</dt><dd><kbd>⌘</kbd><kbd>P</kbd></dd></div><div><dt>Find</dt><dd><kbd>⌘</kbd><kbd>F</kbd></dd></div><div><dt>Replace</dt><dd><kbd>⌥</kbd><kbd>⌘</kbd><kbd>F</kbd></dd></div><div><dt>Run file or all cells</dt><dd><kbd>⌘</kbd><kbd>R</kbd></dd></div><div><dt>Run cell</dt><dd><kbd>⌘</kbd><kbd>Enter</kbd></dd></div></dl></section>
+<section class="links"><div>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><h2>Support</h2><p>Get started with a folder and check supported languages.</p><a href="./en/support/">Frequently asked questions ↗</a></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5q0-2 2-2h14q2 0 2 2v11q0 2-2 2h-8l-5 4v-4H5q-2 0-2-2ZM12 7v4m0 3v.1"/></svg><h2>Bugs and feature requests</h2><p>Report a bug or request a feature on GitHub Issues.</p><a href="https://github.com/mani1261790/Orime/issues">Report on GitHub Issues ↗</a></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 1 0 0 10Zm-9 9q0-6 9-6t9 6Z"/></svg><h2>Follow the developer</h2><p>Find <a href="https://mani1261790.github.io/">Mani</a>, the developer of Orime, on X and GitHub.</p><div><a href="https://x.com/mani124124">X (Twitter) ↗</a>　<a href="https://github.com/mani1261790">GitHub ↗</a></div></article>
+</div></section></main>
+<footer><small>Copyright © 2026 Mani. All rights reserved.</small><div><a href="./en/support/">Support</a><a href="./en/privacy/">Privacy policy</a></div></footer></template>
 </body>
 </html>

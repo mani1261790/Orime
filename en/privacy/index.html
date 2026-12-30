@@ -12,18 +12,23 @@
 <meta property="og:url" content="https://mani1261790.github.io/Orime/en/privacy/">
 <meta property="og:title" content="Orime — Privacy policy">
 <meta property="og:description" content="How Orime handles files, conversations, on-device processing, model downloads and deletion.">
-<meta property="og:image" content="https://mani1261790.github.io/Orime/assets/orime.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://mani1261790.github.io/Orime/assets/orime-wordmark-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Orime app icon and wordmark">
+<meta name="twitter:image" content="https://mani1261790.github.io/Orime/assets/orime-wordmark-card.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@mani124124">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../assets/orime.png">
-<script src="../../site.js"></script>
-<link rel="stylesheet" href="../../style.css">
+<script src="../../site.js?v=beta1"></script>
+<link rel="stylesheet" href="../../style.css?v=beta1">
+
 </head>
 <body>
 <header><nav aria-label="Main"><a class="brand" href="../../en/"><img src="../../assets/orime.png" alt="" width="32" height="32">Orime</a>
-<div><label hidden>◐ <select aria-label="Appearance"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
-<a href="../../privacy/" lang="ja">日本語</a></div></nav></header>
+<div class="nav-end"><label class="appearance" hidden><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.4" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M10 2.6a7.4 7.4 0 0 1 0 14.8z" fill="currentColor"/></svg><span class="appearance-value" aria-hidden="true"></span><select id="appearance" aria-label="Page appearance"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+<a class="language" href="../../privacy/" lang="ja">日本語</a></div></nav></header>
 <main><article class="reader policy"><h1>Orime Privacy Policy</h1><p class="date">Developer Mani · Last updated December 30, 2026</p>
 <h2>Using Orime</h2>
 <p>Orime is an iPad app for writing and running code. Editing and running code require no account. The developer does not operate a server that automatically receives your projects or assistant conversations. The app contains no advertising or usage tracking SDKs.</p>
@@ -48,5 +53,29 @@
 <p><a href="https://mani1261790.github.io/#contact">Contact Mani ↗</a></p>
 <p>Changes to this policy will be posted here with a revised date.</p></article></main>
 <footer><small>Copyright © 2026 Mani. All rights reserved.</small><div><a href="../../en/support/">Support</a><a href="../../en/privacy/">Privacy policy</a></div></footer>
+<template id="translation" data-title="Orime — プライバシーポリシー" data-desc="Orimeのファイルと会話の保存、端末内での処理、モデルのダウンロードと削除について。" data-home="../../"><main><article class="reader policy"><h1>Orime プライバシーポリシー</h1><p class="date">開発者　Mani · 更新日　2026年12月30日</p>
+<h2>Orime での作業</h2>
+<p>Orime は iPad でコードを書き、実行するためのアプリです。編集と実行にアカウント登録は不要です。開発者は、プロジェクトやアシスタントとの会話を自動的に受け取るサーバーを運営していません。アプリに広告や利用状況を追跡する SDK は組み込んでいません。</p>
+<h2>ファイルと自動保存</h2>
+<p>Orime は、利用者が作成したフォルダや「ファイル」で選んだフォルダを読み書きします。変更は元の保存先に自動保存されます。Notebook のセルと実行結果はノートのファイルに保存されます。外部ストレージや iCloud Drive を選ぶと、保存先のサービスの規約に従って同期やバックアップが行われる場合があります。</p>
+<p>次回も同じフォルダを開くためのアクセス情報と、選択したアシスタントの種類は端末に保存します。別のフォルダを開くと、起動時に使うフォルダの設定が切り替わります。プログラムやシェルコマンドは作業フォルダの内容を読み書きできるため、実行する前にコードを確認してください。</p>
+<h2>ファイルの削除と共有</h2>
+<p>「削除」を選ぶと、復元用のファイルが作業フォルダ内の隠しフォルダ .LumaTrash に残る場合があります。フォルダを丸ごと共有する際は、削除した項目や Notebook の出力が含まれていないか確認してください。</p>
+<p>完全に削除したい場合は、必要なファイルを退避したうえで、保存先の隠し項目を表示できる環境で対象の復元用データを削除してください。同期先の「最近削除した項目」やバックアップについては、各サービスの手順に従ってください。アプリを削除しても、外部の保存先にあるファイルは残ります。</p>
+<h2>端末内のアシスタント</h2>
+<p>標準の Apple Intelligence とダウンロード後の Gemma は、質問、会話、選択した範囲や関連する資料を端末内で処理します。アシスタントが質問やプロジェクトの内容を外部の AI サービスへ送信することはありません。</p>
+<p>Gemma を利用する場合は、利用者がダウンロードを開始したときに Hugging Face とその配信先に接続します。モデルの取得には IP アドレスや取得するファイルの情報などが伝わります。取得時にプロジェクトの内容や質問は送りません。モデルは削除するまで端末に保存されます。アシスタント設定で Gemma を選び、「モデルを削除」を押すと削除できます。配信元の方針は <a href="https://huggingface.co/privacy">Hugging Face のプライバシーポリシー ↗</a> をご覧ください。</p>
+<h2>会話の管理</h2>
+<p>会話はアプリのメモリ上で扱います。「新しい会話」を選ぶか、別のプロジェクトに切り替えると会話がリセットされます。</p>
+<h2>公式サイトの閲覧</h2>
+<p>公式サイトは GitHub Pages で配信しています。GitHub はセキュリティのため、サイトを訪れた方の IP アドレスを記録・保存します。サイト独自の広告やアクセス解析は設置していません。詳しくは <a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシーに関する声明 ↗</a> をご覧ください。</p>
+<p>外観を選ぶと、その設定だけをブラウザのローカルストレージに保存します。「自動」に戻すか、ブラウザのサイトデータを消去すると削除できます。</p>
+<h2>お問い合わせと削除の依頼</h2>
+<p>不具合の報告や機能の要望は GitHub Issues で受け付けます。投稿内容とアカウント名は公開され、GitHub の規約に従って管理されます。投稿の編集や削除には GitHub の機能やサポートをご利用ください。</p>
+<p><a href="https://github.com/mani1261790/Orime/issues">Orime · GitHub Issues ↗</a></p>
+<p>個別にお問い合わせいただいた際のメールアドレスや本文、添付ファイルは、返信と問題の調査に使います。対応に必要な期間だけ保管し、不要になったものから削除します。お問い合わせ記録の確認や削除、プライバシーに関するご相談は、下記の窓口から開発者の Mani にご連絡ください。パスワードなどの認証情報、プロジェクト一式、第三者の個人情報は送らないでください。</p>
+<p><a href="https://mani1261790.github.io/#contact">Mani のお問い合わせ窓口 ↗</a></p>
+<p>この方針を変更した場合は、このページの内容と更新日を改めます。</p></article></main>
+<footer><small>Copyright © 2026 Mani. All rights reserved.</small><div><a href="../../support/">サポート</a><a href="../../privacy/">プライバシーポリシー</a></div></footer></template>
 </body>
 </html>

@@ -25,7 +25,7 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--page) 
 nav,footer{max-width:1180px;padding:13px 5%;margin:auto;display:flex;gap:24px;align-items:center;justify-content:space-between}
 nav a,footer a{color:inherit;text-decoration:none;font-size:.85rem;display:inline-flex;align-items:center;min-height:44px}
 nav a:hover,footer a:hover{text-decoration:underline}
-.brand,h1{font-family:"Avenir Next",-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;font-weight:600;letter-spacing:-.05em}
+.brand,h1{font-family:OrimeManrope,"Avenir Next",-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;font-weight:640;letter-spacing:-.045em}
 .brand{gap:6px;font-size:1.32rem}
 nav div,footer div{display:flex;align-items:center;gap:clamp(12px,2.5vw,28px)}
 select{color:inherit;font:inherit;font-size:.85rem;min-height:36px;border:none;background:transparent;cursor:pointer}
@@ -36,29 +36,27 @@ main{position:relative;isolation:isolate}
   mask-image:linear-gradient(#000 0 74%,transparent)}
 .sky:after{content:"";position:absolute;inset:0;background:url(assets/horizon.svg) center top/cover no-repeat;opacity:.69}
 h1,h2{font-feature-settings:"palt";letter-spacing:-.04em;line-height:1.25;text-wrap:balance}
-h1{font-size:clamp(3rem,6.4vw,5.6rem);letter-spacing:-.055em;line-height:1.08}
+h1{font-size:clamp(3.3rem,6.3vw,6rem);letter-spacing:-.055em;line-height:1.08}
 h2{font-size:clamp(1.45rem,2.45vw,2.25rem)}
 p{line-height:1.85;color:var(--muted);text-wrap:pretty}
 .hero{text-align:center;padding:clamp(42px,5vw,78px) 5% clamp(36px,4.2vw,62px)}
 .appicon{display:block;width:clamp(76px,8.7vw,108px);height:auto;margin:0 auto 14px}
 .intro{margin:10px auto 18px;font-size:clamp(1rem,1.35vw,1.12rem);text-wrap:balance}
-.primary{display:inline-flex;align-items:center;gap:10px;color:white;background:#245898;padding:11px 22px;min-height:44px;font-weight:600;border-radius:10px;text-decoration:none;box-shadow:inset 0 1px 2px #ffffff30,0 2px 4px #20324715}
-.primary:hover{color:#fff;background:#174a83}
-.primary svg{stroke:currentColor;width:18px;height:18px}
-.spec{margin-top:8px;font-size:.77rem;line-height:1.4}
-.source{display:inline-block;padding:6px;color:var(--muted);font-size:.82rem}
-#tour{margin:auto;width:min(92%,1120px);text-align:center}
-.ipad{display:block;width:min(100%,115svh);margin:auto;position:relative;cursor:zoom-in;
-  background:#090a0c;border:2px solid #48505a;border-radius:clamp(17px,3.3vw,44px);
-  padding:clamp(7px,1.75vw,23px);box-shadow:0 0 0 1px #b7bec7,0 16px 48px #17283e30,inset 0 0 0 1px #181818}
-.ipad:before{content:"";position:absolute;top:clamp(3.5px,.875vw,11.5px);left:50%;transform:translate(-50%,-50%);width:.7%;aspect-ratio:1;border-radius:50%;background:radial-gradient(#182f52,#05080d);box-shadow:0 0 0 1px #15161a}
-.ipad img{display:block;width:100%;height:auto;border-radius:clamp(8px,1.6vw,19px)}
-.switcher{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:2px;padding:4px;border-radius:14px;background:var(--tint);margin-top:30px}
-button{font:inherit;cursor:pointer;color:var(--muted);border:0;background:none;font-size:.92rem;font-weight:550;min-height:40px;border-radius:11px;padding:7px 18px}
-button[aria-pressed=true]{background:var(--paper);color:var(--ink);box-shadow:0 1px 5px #10244224}
-button:hover{color:var(--ink)}
-.scenes{max-width:40rem;margin:30px auto 0}
-.scenes p{margin-top:12px}
+button{font:inherit;cursor:pointer;color:inherit;border:0;padding:0;background:none}
+.primary a{display:inline-flex;align-items:center;color:white;background:#245898;padding:11px 22px;min-height:44px;font-weight:600;border-radius:10px;text-decoration:none}
+.primary a:hover{background:#174a83}
+.badge,.badge img{display:block;width:fit-content;margin:auto}
+.badge img{height:48px;width:auto}
+.beta-news{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border:1px solid var(--line);background:var(--paper);border-radius:11px;text-decoration:none;color:var(--ink);font-size:.93rem;font-weight:550;box-shadow:0 2px 5px #1024420a}
+.beta-news:hover{border-color:var(--blue)}
+.spec{margin-top:8px;font-size:.8rem;line-height:1.5}
+#tour{margin:auto;width:min(92%,1080px);text-align:center}
+.ipad{display:block;width:100%;margin:auto;position:relative;
+  background:#090a0c;border:2px solid #48505a;border-radius:clamp(19px,3.5vw,48px);
+  padding:clamp(9px,1.75vw,23px);box-shadow:0 0 0 1px #b7bec7,0 16px 48px #17283e30,inset 0 0 0 1px #181818}
+.ipad:before{content:"";position:absolute;top:clamp(4px,.875vw,11.5px);left:50%;transform:translate(-50%,-50%);width:.7%;aspect-ratio:1;border-radius:50%;background:radial-gradient(#182f52,#05080d);box-shadow:0 0 0 1px #15161a}
+.workspace>img{display:block;width:100%;height:auto;border-radius:clamp(8px,1.6vw,19px)}
+[hidden]{display:none!important}
 .features,.keyboard{width:min(950px,88%);margin:auto;padding-block:clamp(44px,6vw,88px)}
 .grid,dl{display:grid;grid-template-columns:1fr 1fr;column-gap:10%;row-gap:42px;margin-top:38px}
 .grid article{display:grid;grid-template-columns:28px 1fr;gap:7px 16px;align-content:start}
@@ -95,10 +93,6 @@ details p{padding-bottom:24px}
   .hero{padding:32px 4%}
   .sky{height:660px}
   .sky:after{background-size:100% auto;background-position:center 64%}
-  .switcher{background:none;margin-top:20px}
-  button{padding:6px 9px;font-size:.85rem}
-  button[aria-pressed=true]{background:var(--tint)}
-  .scenes{margin-top:18px}
   .grid,dl,.links>div{grid-template-columns:1fr}
   .grid,.links>div{row-gap:30px}
   .links article{display:grid;grid-template-columns:32px 1fr;gap:6px 12px;text-align:left}
@@ -108,10 +102,13 @@ details p{padding-bottom:24px}
   footer{flex-direction:column-reverse;gap:8px}
 }
 @media(prefers-reduced-transparency:reduce){header{background:var(--page)}}
-.narrow{display:none}
-@media(max-width:480px){
-  button{padding-inline:clamp(5px,1.85vw,9px);min-width:40px;font-size:clamp(.76rem,3.46vw,.87rem)}
-  button span:first-child{display:none}
-  button .narrow{display:inline}
-  .switcher{padding-inline:0}
-}
+
+@font-face{font-family:OrimeManrope;src:url(assets/fonts/manrope-wordmark.woff) format("woff");font-weight:200 800;font-display:swap}
+.appearance{display:flex;align-items:center;gap:3px;position:relative;padding-right:15px;min-height:44px;white-space:nowrap}
+.appearance svg{width:17px;height:17px;stroke:none}
+.appearance::after{content:"";pointer-events:none;position:absolute;right:1px;top:calc(50% - 3px);width:5px;height:5px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg)}
+.appearance-value{font-size:.86rem;inline-size:3.5em;text-align:center}
+.appearance select{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0}
+.appearance:has(select:focus-visible) .appearance-value{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
+.language{white-space:nowrap}
+@media(max-width:480px){header nav{gap:8px;padding-inline:12px}.nav-end{gap:10px}header .brand{font-size:1.15rem}header .brand img{width:28px;height:28px}}
