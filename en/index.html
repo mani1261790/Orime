@@ -22,8 +22,8 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../assets/orime.png">
 <script src="../site.js?v=screens2"></script>
-<link rel="stylesheet" href="../style.css?v=screens2">
-<script defer src="../gallery.js?v=screens2"></script>
+<link rel="stylesheet" href="../style.css?v=tour3">
+<script defer src="../gallery.js?v=tour3"></script>
 </head>
 <body>
 <header><nav aria-label="Main"><a class="brand" href="../en/"><img src="../assets/orime.png" alt="" width="32" height="32">Orime</a>
@@ -38,6 +38,7 @@
 <p class="spec">Free　·　iPadOS 26 or later　·　TestFlight coming soon</p>
 </section>
 <section id="tour" aria-label="Screenshots">
+<div class="stage" role="group" aria-label="Choose a file or tab. Swipe or use the arrow keys to switch views.">
 <a class="screen" href="../assets/screens/en-1366x1024.webp" aria-label="Enlarge Orime screenshot">
 <picture>
 <source media="(max-width:709px)" srcset="../assets/screens/en-525x773.webp" width="1050" height="1546">
@@ -45,6 +46,9 @@
 <source media="(orientation:portrait)" srcset="../assets/screens/en-1024x1366.webp" width="2048" height="2732">
 <img src="../assets/screens/en-1366x1024.webp" width="2732" height="2048" fetchpriority="high" alt="Orime with main.cpp and sensors.pdf open">
 </picture></a>
+<div class="targets"></div>
+<span class="announcement" role="status"></span>
+</div>
 <dialog aria-label="Orime screenshots">
 <select hidden><option value="../assets/screens/en-1366x1024.webp">Code and PDF in landscape</option><option value="../assets/screens/en-keyboard.webp">Typing with the onscreen keyboard</option><option value="../assets/screens/en-1024x1366.webp">Code and PDF in portrait</option><option value="../assets/screens/en-845x795.webp">Window with the sidebar hidden</option><option value="../assets/screens/en-525x773.webp">Tabs in a narrow window</option><option value="../assets/screens/en-02-notebook.webp">Jupyter Notebook</option><option value="../assets/screens/en-03-data.webp">CSV table</option><option value="../assets/screens/en-04-terminal.webp">Terminal</option></select>
 <button type="button" class="close" aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button>
@@ -74,15 +78,19 @@
 <p class="spec">無料　·　iPadOS 26以降　·　TestFlight準備中</p>
 </section>
 <section id="tour" aria-label="スクリーンショット">
+<div class="stage" role="group" aria-label="ファイルやタブを選択。左右のスワイプまたは矢印キーで画面を切り替え">
 <a class="screen" href="../assets/screens/ja-1366x1024.webp" aria-label="Orimeの画面を拡大">
 <picture>
 <source media="(max-width:709px)" srcset="../assets/screens/ja-525x773.webp" width="1050" height="1546">
-<source media="(max-width:974px)" srcset="../assets/screens/ja-835x901.webp" width="1670" height="1802">
+<source media="(max-width:974px)" srcset="../assets/screens/ja-845x795.webp" width="1690" height="1590">
 <source media="(orientation:portrait)" srcset="../assets/screens/ja-1024x1366.webp" width="2048" height="2732">
 <img src="../assets/screens/ja-1366x1024.webp" width="2732" height="2048" fetchpriority="high" alt="Orimeでmain.cppとsensors.pdfを開いた画面">
 </picture></a>
+<div class="targets"></div>
+<span class="announcement" role="status"></span>
+</div>
 <dialog aria-label="Orimeの画面">
-<select hidden><option value="../assets/screens/ja-1366x1024.webp">横向きでコードとPDFを表示</option><option value="../assets/screens/ja-keyboard.webp">スクリーンキーボードで入力</option><option value="../assets/screens/ja-1024x1366.webp">縦向きでコードとPDFを表示</option><option value="../assets/screens/ja-portrait-keyboard.webp">縦向きでスクリーンキーボードを表示</option><option value="../assets/screens/ja-835x901.webp">ファイル一覧を畳んだウィンドウ</option><option value="../assets/screens/ja-525x773.webp">小さいウィンドウでタブを切り替え</option><option value="../assets/screens/ja-02-notebook.webp">Jupyter Notebook</option><option value="../assets/screens/ja-03-data.webp">CSVの表</option><option value="../assets/screens/ja-04-terminal.webp">ターミナル</option></select>
+<select hidden><option value="../assets/screens/ja-1366x1024.webp">横向きでコードとPDFを表示</option><option value="../assets/screens/ja-keyboard.webp">スクリーンキーボードで入力</option><option value="../assets/screens/ja-1024x1366.webp">縦向きでコードとPDFを表示</option><option value="../assets/screens/ja-portrait-keyboard.webp">縦向きでスクリーンキーボードを表示</option><option value="../assets/screens/ja-845x795.webp">ファイル一覧を畳んだウィンドウ</option><option value="../assets/screens/ja-525x773.webp">小さいウィンドウでタブを切り替え</option><option value="../assets/screens/ja-02-notebook.webp">Jupyter Notebook</option><option value="../assets/screens/ja-03-data.webp">CSVの表</option><option value="../assets/screens/ja-04-terminal.webp">ターミナル</option></select>
 <button type="button" class="close" aria-label="閉じる" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button>
 <button type="button" class="previous" aria-label="前の画面"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
 <figure><a target="_blank" rel="noopener"><img alt="" draggable="false"></a><figcaption aria-live="polite"></figcaption></figure>
