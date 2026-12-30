@@ -30,32 +30,6 @@
       terminal: t('ターミナル','Terminal'),
       result: t('main.cpp の実行例','Sample run of main.cpp')
     };
-    const dialog = tour.querySelector('dialog');
-    const full = dialog.querySelector('img');
-    const gallery = Array.from(dialog.querySelectorAll('option'), option => ({
-      src: new URL(option.value, document.baseURI).href, label: option.text
-    }));
-    let slides, index;
-    function show(i) {
-      index = (i + slides.length) % slides.length;
-      const slide = slides[index];
-      full.src = full.parentElement.href = slide.src;
-      full.alt = slide.label;
-      dialog.querySelector('figcaption').textContent = slide.label + '　' + (index + 1) + ' / ' + slides.length;
-    }
-    cover.addEventListener('click', event => {
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      const pos = gallery.findIndex(slide => slide.src === cover.href);
-      slides = pos < 0 ? [{src: cover.href, label:picture.alt}, ...gallery] : gallery;
-      show(Math.max(0,pos));
-      dialog.showModal();
-    });
-    dialog.querySelector('.previous').onclick = () => show(index - 1);
-    dialog.querySelector('.next').onclick = () => show(index + 1);
-    dialog.querySelector('.close').onclick = () => dialog.close();
-    dialog.addEventListener('click', e => { if(e.target === dialog) dialog.close(); });
-
     // Keep the native picture breakpoints and fetch just the current window.
     const layouts = [...cover.querySelectorAll('source,img')].map(node => ({
       node, media: matchMedia(node.media || 'all'), base:node.srcset || node.getAttribute('src'),
@@ -153,7 +127,6 @@
           hit('terminal','terminal',side,h-62,right-side,62);
         }
       }
-      cover.href = picture.currentSrc;
       picture.alt = drawer ? (overlay ? t('ファイル一覧','File list') : t('サイドバーを閉じた画面','Sidebar hidden')) : labels[key];
       stage.dataset.view = key;
       controls.replaceChildren(buttons);
@@ -163,14 +136,12 @@
     }
     picture.addEventListener('load',position);
     picture.draggable = false;
-    cover.draggable = false;
     navigation(stage, step => {
       const narrow = layout().width === 525;
       const list = ['start',narrow ? 'pdf':'document','notebook','csv','result','assistant'];
       const current = {markdown:'readme',text:'csv',terminal:'result',sidebar:previous}[state] || state;
       go(list[(Math.max(0,list.indexOf(current))+step+list.length)%list.length]);
     });
-    navigation(dialog, step => show(index+step));
     views.set(tour,render);
     render();
   }
